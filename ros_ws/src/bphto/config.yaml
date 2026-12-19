@@ -1,0 +1,76 @@
+# BPHTO maneuver sampling and trajectory selection (Algorithms 1 and 2).
+# candidate_count is the batch size. Only the first candidate_count offsets
+# are used. Longitudinal and lateral offsets are in metres.
+# target_speed is in m/s. barrier_coefficient is the initial value α₀ in
+# the paper. The coefficient increases linearly to 1 over the horizon.
+# position_limits lists x_min, x_max, y_min, y_max in metres.
+# weights apply to speed tracking, longitudinal jerk, lateral error and
+# obstacle residuals in this order.
+# IDM uses 50 horizon samples and a 0.10 s time step by default.
+# Log paths are relative to the ROS workspace and are overwritten on startup.
+setting: cruise_IDM
+configuration:
+
+  cruise_IDM:
+    candidate_count: 5
+    barrier_coefficient: 0.2
+    target_speed: 15
+    longitudinal_offsets: [75, 75.0, 75.0, 75, 75, 75, 75, 75, 75, 75]
+    lateral_offsets: [0, 3, -3, 6, -6, 4, -4, 5]
+    position_limits: [-500, 1500, -8, 8]
+    state_log: "runs/cruise_IDM/state.txt"
+    trajectory_log: "runs/cruise_IDM/trajectory.txt"
+    safety_log: "runs/cruise_IDM/safety.txt"
+    weights: [200, 20, 20, 40]
+
+  merge_IDM:
+    candidate_count: 5
+    barrier_coefficient: 0.2
+    target_speed: 15
+    longitudinal_offsets: [70, 75.0, 80.0, 75, 75, 75, 75, 75, 75, 75]
+    lateral_offsets: [0, -1, 1, -2, 2, -4, 4, 4, -4, 5]
+    position_limits: [-500, 1500, -8, -6]
+    state_log: "runs/merge_IDM/state.txt"
+    trajectory_log: "runs/merge_IDM/trajectory.txt"
+    safety_log: "runs/merge_IDM/safety.txt"
+    weights: [200, 20, 20, 40]
+
+  cruise_NGSIM:
+    time_step: 0.08
+    horizon_steps: 60
+    candidate_count: 5
+    barrier_coefficient: 0.2
+    target_speed: 15
+    longitudinal_offsets: [72, 72, 72, 72, 72, 72, 72]
+    lateral_offsets: [0, -3, 3, -6, 6]
+    position_limits: [-500, 1500, -8, 8]
+    state_log: "runs/cruise_NGSIM/state.txt"
+    trajectory_log: "runs/cruise_NGSIM/trajectory.txt"
+    safety_log: "runs/cruise_NGSIM/safety.txt"
+    weights: [200, 20, 20, 40]
+
+  Racing_IDM:
+    candidate_count: 5
+    barrier_coefficient: 0.2
+    target_speed: 24
+    longitudinal_offsets: [120, 120, 120, 120, 120, 120, 120, 120, 120, 75]
+    lateral_offsets: [0, -3, 3, -5, 5, -5, 5, 6]
+    position_limits: [-500, 1500, -8, 8]
+    state_log: "runs/Racing_IDM/state.txt"
+    trajectory_log: "runs/Racing_IDM/trajectory.txt"
+    safety_log: "runs/Racing_IDM/safety.txt"
+    weights: [200, 20, 20, 40]
+
+  Racing_NGSIM:
+    time_step: 0.08
+    horizon_steps: 60
+    candidate_count: 5
+    barrier_coefficient: 0.2
+    target_speed: 22
+    state_log: "runs/Racing_NGSIM/state.txt"
+    trajectory_log: "runs/Racing_NGSIM/trajectory.txt"
+    safety_log: "runs/Racing_NGSIM/safety.txt"
+    longitudinal_offsets: [105.6, 105.6, 105.6, 105.6, 105.6, 105.6, 105.6, 105.6, 105.6, 105.6]
+    lateral_offsets: [0, -3, 3, -5, 5, 6]
+    position_limits: [-500, 1500, -11, 0]
+    weights: [200, 20, 20, 40]

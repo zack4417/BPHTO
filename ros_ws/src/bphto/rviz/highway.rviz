@@ -1,0 +1,75 @@
+# Adapted from the original BPHTO highway display, with portable window geometry.
+Panels: []
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/MarkerArray
+      Enabled: true
+      Name: BPHTO plans
+      Namespaces: {}
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /visualization_marker_array
+      Value: true
+    - Class: rviz_default_plugins/MarkerArray
+      Enabled: true
+      Name: Ego vehicle
+      Namespaces: {}
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /visualization_marker_ev_array
+      Value: true
+  Enabled: true
+  Global Options:
+    Background Color: 16; 27; 43
+    Fixed Frame: map
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/FocusCamera
+    - Class: rviz_default_plugins/Measure
+  Transformation:
+    Current:
+      Class: rviz_default_plugins/TF
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 45
+      Focal Point: {X: 15, Y: 0, Z: 0}
+      Name: BPHTO highway
+      Near Clip Distance: 0.05
+      Pitch: 0.52
+      Target Frame: base_link
+      Yaw: 3.79
+    Saved:
+      - Class: rviz_default_plugins/Orbit
+        Name: Original BPHTO camera
+        Distance: 46.26227
+        Focal Point: {X: 4.80892, Y: 5.73567, Z: 5.01381}
+        Pitch: 0.284797
+        Target Frame: base_link
+        Yaw: 3.268571
+      - Class: rviz_default_plugins/Orbit
+        Name: Overhead
+        Distance: 71
+        Focal Point: {X: 29, Y: 0, Z: 0}
+        Pitch: 1.56
+        Target Frame: base_link
+        Yaw: 4.712389
+Window Geometry:
+  Height: 864
+  Width: 1440
+  X: 0
+  Y: 0
+  Hide Left Dock: true
+  Hide Right Dock: true

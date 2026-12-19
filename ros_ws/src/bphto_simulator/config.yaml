@@ -1,0 +1,3 @@
+# The active scenario is selected in bphto/config.yaml.
+obstacles: dynamic  # Use static for stationary traffic.
+obstacle_count: 5

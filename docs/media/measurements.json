@@ -1,0 +1,78 @@
+{
+  "cruise_IDM": {
+    "cycles": 200,
+    "mean_command_mps": 15.149582,
+    "mean_abs_longitudinal_jerk_mps3": 0.34168528905,
+    "mean_solver_cpu_ms": 13.051819999999998,
+    "p95_solver_cpu_ms": 13.2487,
+    "minimum_logged_h": 1.09703,
+    "cycles_with_negative_h": 0,
+    "simulator_overlap_cycles": 0,
+    "overlap_cycle_numbers": [],
+    "minimum_center_distance_m": 2.960783217854911
+  },
+  "cruise_IDM_static": {
+    "cycles": 300,
+    "mean_command_mps": 14.937799000000002,
+    "mean_abs_longitudinal_jerk_mps3": 0.17881186989999998,
+    "mean_solver_cpu_ms": 13.100723333333333,
+    "p95_solver_cpu_ms": 13.223550000000001,
+    "minimum_logged_h": 0.606967,
+    "cycles_with_negative_h": 0,
+    "simulator_overlap_cycles": 0,
+    "overlap_cycle_numbers": [],
+    "minimum_center_distance_m": 2.53554492972549
+  },
+  "Racing_IDM": {
+    "cycles": 100,
+    "mean_command_mps": 22.227092,
+    "mean_abs_longitudinal_jerk_mps3": 0.3716199782000001,
+    "mean_solver_cpu_ms": 13.38795,
+    "p95_solver_cpu_ms": 21.480050000000002,
+    "minimum_logged_h": 0.750329,
+    "cycles_with_negative_h": 0,
+    "simulator_overlap_cycles": 0,
+    "overlap_cycle_numbers": [],
+    "minimum_center_distance_m": 2.6595277937415243
+  },
+  "merge_IDM": {
+    "cycles": 25,
+    "mean_command_mps": 15.461516,
+    "mean_abs_longitudinal_jerk_mps3": 0.5734855480000001,
+    "mean_solver_cpu_ms": 15.40484,
+    "p95_solver_cpu_ms": 21.5452,
+    "minimum_logged_h": 4.90991,
+    "cycles_with_negative_h": 0,
+    "simulator_overlap_cycles": 0,
+    "overlap_cycle_numbers": [],
+    "minimum_center_distance_m": 5.219331449672228
+  },
+  "cruise_NGSIM": {
+    "cycles": 300,
+    "mean_command_mps": 15.396245333333336,
+    "mean_abs_longitudinal_jerk_mps3": 0.25115242692666667,
+    "mean_solver_cpu_ms": 23.687606666666667,
+    "p95_solver_cpu_ms": 25.802,
+    "minimum_logged_h": 1.41774,
+    "cycles_with_negative_h": 0,
+    "simulator_overlap_cycles": 0,
+    "overlap_cycle_numbers": [],
+    "minimum_center_distance_m": 3.152401586291834
+  },
+  "Racing_NGSIM": {
+    "cycles": 100,
+    "mean_command_mps": 20.430393,
+    "mean_abs_longitudinal_jerk_mps3": 0.351518041,
+    "mean_solver_cpu_ms": 25.44877,
+    "p95_solver_cpu_ms": 25.71765,
+    "minimum_logged_h": -0.749383,
+    "cycles_with_negative_h": 3,
+    "simulator_overlap_cycles": 3,
+    "overlap_cycle_numbers": [
+      78,
+      79,
+      80
+    ],
+    "minimum_center_distance_m": 1.001605189840309
+  }
+}

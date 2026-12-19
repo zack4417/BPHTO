@@ -1,0 +1,10 @@
+.vscode/
+__pycache__/
+*.py[cod]
+*.o
+/ros_ws/build/
+/ros_ws/install/
+/ros_ws/log/
+/ros_ws/runs/
+/ros_ws/src/bphto_simulator/bphto_simulator/ngsim_data*.csv
+/ros_ws/src/highway_car/highway_car/ngsim_data*.csv
