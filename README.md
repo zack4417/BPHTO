@@ -12,11 +12,15 @@ BPHTO plans several driving maneuvers in parallel. At each control cycle, it pre
 
 [![Live RViz2 view of the BPHTO ego vehicle, selected plan, alternatives and surrounding IDM traffic](docs/media/bphto-rviz2.gif)](docs/media/bphto-rviz2-demo.mp4)
 
-**BPHTO in RViz2** · [Watch the four-scenario demo](docs/media/bphto-rviz2-demo.mp4) · [Run this view](#rviz2-visualization) · [Paper results](#simulation-results)
+**BPHTO in RViz2** · [Watch the four-scenario demo (54 s)](docs/media/bphto-rviz2-demo.mp4) · [Run this view](#rviz2-visualization) · [Paper results](#simulation-results)
+
+[![Overhead view of BPHTO in IDM traffic with the selected trajectory, alternative paths, speed and solver time](docs/media/bphto-idm.gif)](docs/media/bphto-overhead-demo.mp4)
+
+**BPHTO overhead replay** · [Watch the four-scenario replay (76.5 s)](docs/media/bphto-overhead-demo.mp4) · [Record a run](#record-a-headless-run) · [Render the replay](experiments/README.md#render-the-four-demonstration-scenarios)
 
 ## Project videos
 
-[Watch the project overview on YouTube](https://www.youtube.com/watch?v=6pVSoaKdr3M) or open an original recording from the [BPHTO project page](https://sites.google.com/view/bphto) below. The preview above shows the live RViz2 display from this release.
+[Watch the project overview on YouTube](https://www.youtube.com/watch?v=6pVSoaKdr3M) or open an original recording from the [BPHTO project page](https://sites.google.com/view/bphto) below.
 
 | Original video | Driving task | Related results |
 | --- | --- | --- |
@@ -73,8 +77,6 @@ ros2 launch bphto rviz.launch.py scenario:=cruise_NGSIM
 ```
 
 Each launch copies the installed configuration into a new run directory printed in the terminal. The simulation waits for both RViz displays before the first cycle. See [NGSIM data and checksums](experiments/README.md#ngsim-inputs) and [RViz topics, camera settings and troubleshooting](ros_ws/README.md#rviz2-displays).
-
-[RViz2 demo (54 s)](docs/media/bphto-rviz2-demo.mp4) · [Overhead replay (76.5 s)](docs/media/bphto-overhead-demo.mp4) · [IDM preview](docs/media/bphto-idm.gif)
 
 ### Record a headless run
 
