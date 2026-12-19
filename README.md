@@ -14,9 +14,13 @@ BPHTO plans several driving maneuvers in parallel. At each control cycle, it pre
 
 **BPHTO in RViz2** · [Watch the four-scenario demo (54 s)](docs/media/bphto-rviz2-demo.mp4) · [Run this view](#rviz2-visualization) · [Paper results](#simulation-results)
 
-[![Overhead view of BPHTO in IDM traffic with the selected trajectory, alternative paths, speed and solver time](docs/media/bphto-idm.gif)](docs/media/bphto-overhead-demo.mp4)
+[![BPHTO overhead replay showing NGSIM I-80 cruise, dynamic IDM traffic, stationary obstacles and a merge](docs/media/bphto-overhead.gif)](docs/media/bphto-overhead-demo.mp4)
 
-**BPHTO overhead replay** · [Watch the four-scenario replay (76.5 s)](docs/media/bphto-overhead-demo.mp4) · [Record a run](#record-a-headless-run) · [Render the replay](experiments/README.md#render-the-four-demonstration-scenarios)
+**BPHTO overhead replay** · [NGSIM I-80 cruise (24 s)](docs/media/bphto-ngsim-i80.mp4) · [NGSIM data](experiments/README.md#ngsim-inputs) · [Record a run](#record-a-headless-run) · [Render the replay](experiments/README.md#render-the-four-demonstration-scenarios)
+
+The 18-second preview opens with NGSIM I-80 traffic. The on-screen clock resets for each scenario.
+
+[Full replay (76.5 s)](docs/media/bphto-overhead-demo.mp4) · 0:00 IDM cruise · 0:20 Static obstacles · 0:50 IDM merge · 0:52.5 NGSIM I-80 cruise
 
 ## Project videos
 
